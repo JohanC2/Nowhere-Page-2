@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nowhere Page - Música Inglesa</title>
+    <meta name="description" content="Descubre la historia, artistas y estilos de la música inglesa en Nowhere Page">
+    
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <script src="historia-script.js" defer></script>
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+    
+    <header class="header" role="banner">
+        <div class="logo-box">
+            <a href="Index.html">
+                <img src="Imagenes/Logo.png" alt="Nowhere Page - Música Inglesa" class="site-logo">
+            </a>
+        </div>
+        
+        <!-- Menú de escritorio -->
+        <nav class="nav" role="navigation" aria-label="Navegación principal">
+            <ul>
+                <li class="dropdown">
+                    <a href="Historia.html" class="dropdown-toggle">Estilos</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="Historia.html#rock-clasico">Rock Clásico</a></li>
+                        <li><a href="Historia.html#punk">Punk</a></li>
+                        <li><a href="Historia.html#britpop">Britpop</a></li>
+                        <li><a href="Historia.html#indie">Indie</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="Artistas.html" class="dropdown-toggle">Artistas</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="Artistas.html#the-beatles">The Beatles</a></li>
+                        <li><a href="Artistas.html#the-rolling-stones">The Rolling Stones</a></li>
+                        <li><a href="Artistas.html#led-zeppelin">Led Zeppelin</a></li>
+                        <li><a href="Artistas.html#queen">Queen</a></li>
+                        <li><a href="Artistas.html#oasis">Oasis</a></li>
+                        <li class="more-artists"><a href="Artistas.html" class="view-more-btn">Ver más →</a></li>
+                    </ul>
+                </li>
+                <li><a href="#" id="header-discover-button">Descubre</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr class="separator">
+
+    <main id="main-content" class="content-area" role="main">
+        <section class="personalized-message" aria-labelledby="message-heading">
+            <h2 id="message-heading">Mensaje Personalizado</h2>
+            <div id="time-based-message" class="message-content">
+                <!-- Mensaje dinámico se insertará aquí -->
+            </div>
+        </section>
+
+
+        <section class="main-story" aria-labelledby="main-headline">
+            <div class="main-image-container">
+                <img src="Imagenes/Oasis.webp" alt="Liam y Noel Gallagher en el escenario durante su reunión" class="main-image">
+            </div>
+            <div class="main-text">
+                <h1 id="main-headline" class="story-headline">LA ESPERA TERMINÓ: OASIS VUELVE POR SU TRONO EN UN REGRESO HISTÓRICO</h1>
+                <p class="story-snippet">Dieciséis años de silencio y rencillas han llegado a su fin. Liam y Noel Gallagher vuelven a pisar juntos el escenario para la gira 'Oasis Live '25', celebrando el legado que definió al Britpop. El mundo del rock ha parado para presenciar el reencuentro más explosivo de la historia reciente.</p>
+            </div>
+        </section>
+
+        <section class="artists-section" aria-labelledby="artists-heading">
+            <h2 id="artists-heading">Artistas Destacados</h2>
+            <div class="artist-list-wrapper" role="region" aria-label="Carrusel de artistas destacados">
+                <button class="arrow left-arrow" aria-label="Anterior artistas" tabindex="0">◀</button>
+                <div class="artist-circles-container" role="list" aria-label="Lista de artistas">
+                    <a href="Artistas.html#the-beatles" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/The Beatles.jpeg" alt="The Beatles" class="artist-image">
+                    </a>
+                    <a href="Artistas.html#the-rolling-stones" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/Rolling stones.webp" alt="The Rolling Stones" class="artist-image">
+                    </a>
+                    <a href="Artistas.html#led-zeppelin" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/Led zepellin.jpg" alt="Led Zeppelin" class="artist-image">
+                    </a>
+                    <a href="Artistas.html#queen" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/queen.jpg" alt="Queen" class="artist-image">
+                    </a>
+                    <a href="Artistas.html#the-clash" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/the-clash.webp" alt="The Clash" class="artist-image">
+                    </a>
+                    <a href="Artistas.html#sex-pistols" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/sex pistols.webp" alt="Sex Pistols" class="artist-image">
+                    </a>
+                    <a href="Artistas.html#the-damned" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/the damned.jpg" alt="The Damned" class="artist-image">
+                    </a>
+                    <a href="Artistas.html#buzzcocks" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/buzzcocks.jpg" alt="Buzzcocks" class="artist-image">
+                    </a>
+                    <a href="Artistas.html#oasis" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/Oasis 2.jpg" alt="Oasis" class="artist-image">
+                    </a>
+                    <a href="Artistas.html#blur" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/Blur.jpeg" alt="Blur" class="artist-image">
+                    </a>
+                    <a href="Artistas.html#suede" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/suede.jpg" alt="Suede" class="artist-image">
+                    </a>
+                    <a href="Artistas.html#pulp" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/PULP.jpg" alt="Pulp" class="artist-image">
+                    </a>
+                    <a href="Artistas.html#the-smiths" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/the smiths.jpg" alt="The Smiths" class="artist-image">
+                    </a>
+                    <a href="Artistas.html#franz-ferdinand" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/franz ferdinand.jpg" alt="Franz Ferdinand" class="artist-image">
+                    </a>
+                    <a href="Artistas.html#the-killers" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/The Killers.jpg" alt="The Killers" class="artist-image">
+                    </a>
+                    <a href="Artistas.html#the-libertines" class="artist-circle" role="listitem" tabindex="0">
+                        <img src="Imagenes/the libertines.jpg" alt="The Libertines" class="artist-image">
+                    </a>
+                </div>
+                <button class="arrow right-arrow" aria-label="Siguiente artistas" tabindex="0">▶</button>
+            </div>
+        </section>
+
+        <section class="image-slider" aria-labelledby="slider-heading">
+            <h2 id="slider-heading">Galería de Artistas</h2>
+            <div class="slider-container">
+                <div class="slider-wrapper">
+                    <div class="slide">
+                        <img src="Imagenes/The Beatles.jpeg" alt="The Beatles">
+                        <div class="slide-caption">The Beatles - La banda más influyente de todos los tiempos</div>
+                    </div>
+                    <div class="slide">
+                        <img src="Imagenes/Oasis.webp" alt="Oasis">
+                        <div class="slide-caption">Oasis - Los reyes del Britpop</div>
+                    </div>
+                    <div class="slide">
+                        <img src="Imagenes/queen.jpg" alt="Queen">
+                        <div class="slide-caption">Queen - Espectáculo y talento sin límites</div>
+                    </div>
+                    <div class="slide">
+                        <img src="Imagenes/the-clash.webp" alt="The Clash">
+                        <div class="slide-caption">The Clash - La única banda que importa</div>
+                    </div>
+                    <div class="slide">
+                        <img src="Imagenes/Rolling stones.webp" alt="The Rolling Stones">
+                        <div class="slide-caption">The Rolling Stones - Rock and roll para siempre</div>
+                    </div>
+                    <div class="slide">
+                        <img src="Imagenes/Led zepellin.jpg" alt="Led Zeppelin">
+                        <div class="slide-caption">Led Zeppelin - Dioses del rock duro</div>
+                    </div>
+                    <div class="slide">
+                        <img src="Imagenes/sex pistols.webp" alt="Sex Pistols">
+                        <div class="slide-caption">Sex Pistols - Anarquía en el Reino Unido</div>
+                    </div>
+                    <div class="slide">
+                        <img src="Imagenes/the damned.jpg" alt="The Damned">
+                        <div class="slide-caption">The Damned - Pioneros del punk británico</div>
+                    </div>
+                    <div class="slide">
+                        <img src="Imagenes/buzzcocks.jpg" alt="Buzzcocks">
+                        <div class="slide-caption">Buzzcocks - Punk melódico y energía cruda</div>
+                    </div>
+                    <div class="slide">
+                        <img src="Imagenes/Blur.jpeg" alt="Blur">
+                        <div class="slide-caption">Blur - Sonidos británicos para nuevas generaciones</div>
+                    </div>
+                    <div class="slide">
+                        <img src="Imagenes/suede.jpg" alt="Suede">
+                        <div class="slide-caption">Suede - Glam rock con actitud indie</div>
+                    </div>
+                    <div class="slide">
+                        <img src="Imagenes/PULP.jpg" alt="Pulp">
+                        <div class="slide-caption">Pulp - Elegancia y sátira británica</div>
+                    </div>
+                    <div class="slide">
+                        <img src="Imagenes/the smiths.jpg" alt="The Smiths">
+                        <div class="slide-caption">The Smiths - Melancolía y poesía alternativa</div>
+                    </div>
+                    <div class="slide">
+                        <img src="Imagenes/franz ferdinand.jpg" alt="Franz Ferdinand">
+                        <div class="slide-caption">Franz Ferdinand - Post-punk revival con estilo</div>
+                    </div>
+                    <div class="slide">
+                        <img src="Imagenes/The Killers.jpg" alt="The Killers">
+                        <div class="slide-caption">The Killers - Rock alternativo con toques de new wave</div>
+                    </div>
+                    <div class="slide">
+                        <img src="Imagenes/the libertines.jpg" alt="The Libertines">
+                        <div class="slide-caption">The Libertines - Caos y poesía del indie británico</div>
+                    </div>
+                </div>
+                <button class="slider-btn prev-btn" aria-label="Anterior imagen">‹</button>
+                <button class="slider-btn next-btn" aria-label="Siguiente imagen">›</button>
+                <div class="slider-dots">
+                    <button class="dot active" aria-label="Ir a imagen 1" data-slide="0"></button>
+                    <button class="dot" aria-label="Ir a imagen 2" data-slide="1"></button>
+                    <button class="dot" aria-label="Ir a imagen 3" data-slide="2"></button>
+                    <button class="dot" aria-label="Ir a imagen 4" data-slide="3"></button>
+                    <button class="dot" aria-label="Ir a imagen 5" data-slide="4"></button>
+                    <button class="dot" aria-label="Ir a imagen 6" data-slide="5"></button>
+                    <button class="dot" aria-label="Ir a imagen 7" data-slide="6"></button>
+                    <button class="dot" aria-label="Ir a imagen 8" data-slide="7"></button>
+                    <button class="dot" aria-label="Ir a imagen 9" data-slide="8"></button>
+                    <button class="dot" aria-label="Ir a imagen 10" data-slide="9"></button>
+                    <button class="dot" aria-label="Ir a imagen 11" data-slide="10"></button>
+                    <button class="dot" aria-label="Ir a imagen 12" data-slide="11"></button>
+                    <button class="dot" aria-label="Ir a imagen 13" data-slide="12"></button>
+                    <button class="dot" aria-label="Ir a imagen 14" data-slide="13"></button>
+                    <button class="dot" aria-label="Ir a imagen 15" data-slide="14"></button>
+                    <button class="dot" aria-label="Ir a imagen 16" data-slide="15"></button>
+                </div>
+            </div>
+        </section>
+
+        <section class="styles-evolution" aria-labelledby="styles-heading">
+            <h2 id="styles-heading">Elige tu estilo</h2>
+            <div class="timeline" role="list" aria-label="Estilos musicales disponibles">
+                <div class="style-item" role="listitem">
+                    <p>Rock Clásico</p>
+                    <a href="Historia.html#rock-clasico" class="icon-box" tabindex="0" role="button" aria-label="Explorar estilo Rock Clásico">
+                        <img src="Imagenes/guitar-svgrepo-com.svg" alt="Icono de Guitarra" class="style-icon">
+                    </a>
+                </div>
+                <div class="timeline-connector" aria-hidden="true"></div>
+
+                <div class="style-item" role="listitem">
+                    <p>Punk</p>
+                    <a href="Historia.html#punk" class="icon-box" tabindex="0" role="button" aria-label="Explorar estilo Punk">
+                        <img src="Imagenes/rocker-svgrepo-com.svg" alt="Icono de Cabeza Punk" class="style-icon">
+                    </a>
+                </div>
+                <div class="timeline-connector" aria-hidden="true"></div>
+
+                <div class="style-item" role="listitem">
+                    <p>Britpop</p>
+                    <a href="Historia.html#britpop" class="icon-box" tabindex="0" role="button" aria-label="Explorar estilo Britpop">
+                        <img src="Imagenes/music-drums-svgrepo-com.svg" alt="Icono de Batería" class="style-icon">
+                    </a>
+                </div>
+                <div class="timeline-connector" aria-hidden="true"></div>
+
+                <div class="style-item" role="listitem">
+                    <p>Indie</p>
+                    <a href="Historia.html#indie" class="icon-box" tabindex="0" role="button" aria-label="Explorar estilo Indie">
+                        <img src="Imagenes/microphone-svgrepo-com.svg" alt="Icono de Micrófono" class="style-icon">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2025 Nowhere Page - Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>

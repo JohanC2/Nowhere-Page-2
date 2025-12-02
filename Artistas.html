@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nowhere Page - Artistas Británicos</title>
+    <meta name="description" content="Conoce a los artistas más influyentes de la música británica">
+    
+    <link rel="stylesheet" href="artistas-styles.css">
+    <script src="script.js" defer></script>
+    <script src="historia-script.js" defer></script>
+</head>
+<body>
+    
+    <header class="header" role="banner">
+        <div class="logo-box">
+            <a href="Index.html">
+                <img src="Imagenes/Logo.png" alt="Nowhere Page - Música Inglesa" class="site-logo">
+            </a>
+        </div>
+        
+        <!-- Menú de escritorio -->
+        <nav class="nav" role="navigation" aria-label="Navegación principal">
+            <ul>
+                <li><a href="Index.html">Inicio</a></li>
+                <li class="dropdown">
+                    <a href="Historia.html" class="dropdown-toggle">Estilos</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="Historia.html#rock-clasico">Rock Clásico</a></li>
+                        <li><a href="Historia.html#punk">Punk</a></li>
+                        <li><a href="Historia.html#britpop">Britpop</a></li>
+                        <li><a href="Historia.html#indie">Indie</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="Artistas.html" class="dropdown-toggle">Artistas</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#the-beatles">The Beatles</a></li>
+                        <li><a href="#the-rolling-stones">The Rolling Stones</a></li>
+                        <li><a href="#led-zeppelin">Led Zeppelin</a></li>
+                        <li><a href="#queen">Queen</a></li>
+                        <li><a href="#oasis">Oasis</a></li>
+                        <li class="more-artists"><a href="#" class="view-more-btn">Ver más →</a></li>
+                    </ul>
+                </li>
+                <li><a href="#" id="header-discover-button">Descubre</a></li>
+            </ul>
+        </nav>
+        
+    </header>
+
+    <hr class="separator">
+
+    <main id="main-content" class="content-area" role="main">
+        <section class="hero-section" aria-labelledby="hero-heading">
+            <h1 id="hero-heading">Artistas que definieron la música britanica</h1>
+        </section>
+
+        <section class="artists-grid" aria-labelledby="artists-heading">
+            <div class="artist-card" id="the-beatles">
+                <div class="artist-image-container">
+                    <img src="Imagenes/The Beatles ED SULLIVAN.webp" alt="The Beatles" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>The Beatles</h3>
+                        <p class="artist-genre">Rock Clásico</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>The Beatles</h3>
+                    <p class="artist-description">La banda más influyente de la historia del rock, responsable de la invasión británica y de revolucionar la música popular mundial. Formados en Liverpool en 1960, John Lennon, Paul McCartney, George Harrison y Ringo Starr transformaron el panorama musical con innovaciones en la composición, producción y estudio de grabación, creando álbumes legendarios como "Sgt. Pepper's Lonely Hearts Club Band" y "Abbey Road".</p>
+                </div>
+            </div>
+    
+            <div class="artist-card" id="the-clash">
+                <div class="artist-image-container">
+                    <img src="Imagenes/the-clash.webp" alt="The Clash" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>The Clash</h3>
+                        <p class="artist-genre">Punk</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>The Clash</h3>
+                    <p class="artist-description">Una de las bandas más importantes del punk rock, conocida por su energía política y su fusión de reggae y punk. Emergiendo de Londres en 1976, Joe Strummer y Mick Jones lideraron esta banda que trascendió el punk para incorporar elementos de reggae, rockabilly y ska, creando álbumes influyentes como "London Calling" y convirtiéndose en "la única banda que importa" según la crítica.</p>
+                </div>
+            </div>
+    
+            <div class="artist-card" id="oasis">
+                <div class="artist-image-container">
+                    <img src="Imagenes/Oasis 2.jpg" alt="Oasis" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>Oasis</h3>
+                        <p class="artist-genre">Britpop</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>Oasis</h3>
+                    <p class="artist-description">Los hermanos Gallagher lideraron el movimiento Britpop de los 90 con actitud arrogante y himnos que definieron una década. Formados en Manchester en 1991, Oasis se convirtieron en la banda más grande del Reino Unido con álbumes como "(What's the Story) Morning Glory?" y canciones icónicas como "Wonderwall" y "Don't Look Back in Anger", representando el espíritu de la clase trabajadora británica.</p>
+                </div>
+            </div>
+    
+            <div class="artist-card" id="the-smiths">
+                <div class="artist-image-container">
+                    <img src="Imagenes/the smiths.jpg" alt="The Smiths" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>The Smiths</h3>
+                        <p class="artist-genre">Indie</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>The Smiths</h3>
+                    <p class="artist-description">Con Morrissey al frente y Johnny Marr en la guitarra, crearon un sonido melancólico que definió el indie rock británico. Formados en Manchester en 1982, The Smiths revolucionaron la música independiente con letras poéticas y melancólicas sobre la vida británica, creando álbumes como "The Queen Is Dead" que influenciaron a generaciones de músicos independientes.</p>
+                </div>
+            </div>
+
+            <!-- Rock Clásico Artists -->
+            <div class="artist-card" id="the-rolling-stones">
+                <div class="artist-image-container">
+                    <img src="Imagenes/Rolling stones.webp" alt="The Rolling Stones" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>The Rolling Stones</h3>
+                        <p class="artist-genre">Rock Clásico</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>The Rolling Stones</h3>
+                    <p class="artist-description">Formados en Londres en 1962, The Rolling Stones se convirtieron en la encarnación del rock and roll rebelde. Con Mick Jagger y Keith Richards al frente, la banda ha mantenido su relevancia durante más de seis décadas con álbumes icónicos como "Exile on Main St." y "Sticky Fingers", definiendo el sonido del rock con su fusión de blues, rhythm and blues y rock.</p>
+                </div>
+            </div>
+
+            <div class="artist-card" id="led-zeppelin">
+                <div class="artist-image-container">
+                    <img src="Imagenes/Led zepellin.jpg" alt="Led Zeppelin" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>Led Zeppelin</h3>
+                        <p class="artist-genre">Rock Clásico</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>Led Zeppelin</h3>
+                    <p class="artist-description">Considerados uno de los grupos más influyentes en la historia del rock, Led Zeppelin fusionaron blues, folk y hard rock para crear un sonido poderoso y épico. Con Robert Plant, Jimmy Page, John Paul Jones y John Bonham, la banda revolucionó el concepto del álbum de rock con obras maestras como "Led Zeppelin IV" y "Physical Graffiti", estableciendo los cimientos del hard rock y el heavy metal.</p>
+                </div>
+            </div>
+
+            <div class="artist-card" id="queen">
+                <div class="artist-image-container">
+                    <img src="Imagenes/queen.jpg" alt="Queen" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>Queen</h3>
+                        <p class="artist-genre">Rock Clásico</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>Queen</h3>
+                    <p class="artist-description">Con Freddie Mercury como uno de los vocalistas más carismáticos de la historia, Queen trascendió las fronteras del rock para incorporar elementos de ópera, pop y teatro. Formados en Londres en 1970, la banda creó himnos atemporales como "Bohemian Rhapsody" y "We Will Rock You", convirtiéndose en una de las bandas más queridas y exitosas de todos los tiempos.</p>
+                </div>
+            </div>
+
+            <!-- Punk Artists -->
+            <div class="artist-card" id="sex-pistols">
+                <div class="artist-image-container">
+                    <img src="Imagenes/sex pistols.webp" alt="Sex Pistols" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>Sex Pistols</h3>
+                        <p class="artist-genre">Punk</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>Sex Pistols</h3>
+                    <p class="artist-description">Los Sex Pistols encarnaron la esencia del punk rock con su actitud anárquica y su sonido crudo y directo. Formados en Londres en 1975 y liderados por Johnny Rotten, la banda se convirtió en el símbolo de la rebelión juvenil con su único álbum "Never Mind the Bollocks, Here's the Sex Pistols", que definió el sonido y la estética del movimiento punk británico.</p>
+                </div>
+            </div>
+
+            <div class="artist-card" id="the-damned">
+                <div class="artist-image-container">
+                    <img src="Imagenes/the damned.jpg" alt="The Damned" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>The Damned</h3>
+                        <p class="artist-genre">Punk</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>The Damned</h3>
+                    <p class="artist-description">Considerados la primera banda punk británica en lanzar un sencillo ("New Rose" en 1976), The Damned combinaron la energía del punk con elementos de rock gótico y psicodélico. Liderados por Dave Vanian, la banda ha evolucionado a lo largo de las décadas manteniendo su espíritu irreverente y su influencia en el desarrollo del punk rock y el post-punk.</p>
+                </div>
+            </div>
+
+            <div class="artist-card" id="buzzcocks">
+                <div class="artist-image-container">
+                    <img src="Imagenes/buzzcocks.jpg" alt="Buzzcocks" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>Buzzcocks</h3>
+                        <p class="artist-genre">Punk</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>Buzzcocks</h3>
+                    <p class="artist-description">Originarios de Manchester, Buzzcocks se distinguieron por combinar la velocidad del punk con melodías pop pegadizas y letras sobre el amor y las relaciones. Liderados por Pete Shelley y Steve Diggle, la banda fue pionera en el pop punk y creó algunos de los himnos más duraderos del movimiento como "Ever Fallen in Love (With Someone You Shouldn't've)", influyendo a generaciones de músicos punk y alternativos.</p>
+                </div>
+            </div>
+
+            <!-- Britpop Artists -->
+            <div class="artist-card" id="blur">
+                <div class="artist-image-container">
+                    <img src="Imagenes/Blur.jpeg" alt="Blur" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>Blur</h3>
+                        <p class="artist-genre">Britpop</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>Blur</h3>
+                    <p class="artist-description">Formados en Londres en 1988, Blur se convirtieron en una de las bandas centrales del movimiento Britpop con su mezcla de pop británico, rock alternativo e influencias del Kinks. Con Damon Albarn al frente, la banda evolucionó desde sus inicios influenciados por el Madchester hasta crear álbumes icónicos como "Parklife" y "13", representando la faceta más artística y experimental del Britpop.</p>
+                </div>
+            </div>
+
+            <div class="artist-card" id="suede">
+                <div class="artist-image-container">
+                    <img src="Imagenes/suede.jpg" alt="Suede" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>Suede</h3>
+                        <p class="artist-genre">Britpop</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>Suede</h3>
+                    <p class="artist-description">Considerados los pioneros del movimiento Britpop, Suede combinaron el glam rock de los 70 con el indie rock de los 90 para crear un sonido único y teatral. Liderados por Brett Anderson, la banda irrumpió en la escena musical con su álbum debut homónimo en 1993, estableciendo las bases estéticas y sonoras que definirían el Britpop antes de que Oasis y Blur dominaran las listas.</p>
+                </div>
+            </div>
+
+            <div class="artist-card" id="pulp">
+                <div class="artist-image-container">
+                    <img src="Imagenes/PULP.jpg" alt="Pulp" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>Pulp</h3>
+                        <p class="artist-genre">Britpop</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>Pulp</h3>
+                    <p class="artist-description">Liderados por el carismático Jarvis Cocker, Pulp se convirtieron en los poetas de la clase trabajadora británica con sus letras observacionales y su sonido ecléctico. Después de años en la oscuridad, la banda irrumpió en el mainstream con álbumes como "His 'n' Hers" y el icónico "Different Class", creando himnos como "Common People" que capturaron la esencia de la vida suburbana británica.</p>
+                </div>
+            </div>
+
+            <!-- Indie Artists -->
+            <div class="artist-card" id="franz-ferdinand">
+                <div class="artist-image-container">
+                    <img src="Imagenes/franz ferdinand.jpg" alt="Franz Ferdinand" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>Franz Ferdinand</h3>
+                        <p class="artist-genre">Indie</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>Franz Ferdinand</h3>
+                    <p class="artist-description">Formados en Glasgow en 2002, Franz Ferdinand revitalizaron el indie rock británico con su mezcla de post-punk, art rock y dance. Liderados por Alex Kapranos, la banda irrumpió en la escena musical con su álbum debut homónimo y el éxito "Take Me Out", definiendo el sonido del post-punk revival y liderando la nueva ola de bandas indie británicas de principios de los 2000.</p>
+                </div>
+            </div>
+
+            <div class="artist-card" id="the-killers">
+                <div class="artist-image-container">
+                    <img src="Imagenes/The Killers.jpg" alt="The Killers" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>The Killers</h3>
+                        <p class="artist-genre">Indie</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>The Killers</h3>
+                    <p class="artist-description">Aunque originarios de Las Vegas, The Killers se convirtieron en una de las bandas más influyentes en la escena indie británica de los 2000. Con Brandon Flowers al frente, la banda combinó el new wave, el post-punk y el synth-pop para crear himnos como "Mr. Brightside" y "Somebody Told Me", influyendo profundamente en el sonido del indie rock británico de la década.</p>
+                </div>
+            </div>
+
+            <div class="artist-card" id="the-libertines">
+                <div class="artist-image-container">
+                    <img src="Imagenes/the libertines.jpg" alt="The Libertines" class="artist-image">
+                    <div class="artist-overlay">
+                        <h3>The Libertines</h3>
+                        <p class="artist-genre">Indie</p>
+                    </div>
+                </div>
+                <div class="artist-info">
+                    <h3>The Libertines</h3>
+                    <p class="artist-description">Con su caótica energía y su estética punk-garage, The Libertines se convirtieron en los héroes de la escena indie británica de principios de los 2000. La relación tumultuosa entre los vocalistas y guitarristas Pete Doherty y Carl Barât alimentó tanto su música como su leyenda, creando álbumes icónicos como "Up the Bracket" que definieron el sonido del garage rock revival británico.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2025 Nowhere Page - Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
